@@ -1,0 +1,27 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320">
+  <defs>
+    <linearGradient id="wp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#35D5F5"></stop>
+      <stop offset="50%" stop-color="#3865F5"></stop>
+      <stop offset="100%" stop-color="#A34BFA"></stop>
+    </linearGradient>
+  </defs>
+
+  <path d="M35 65 H85 Q101 65 111 84
+           L168 185 L225 84 Q235 65 251 65
+           H278 L200 214 Q187 238 163 238
+           Q140 238 127 214 Z" fill="url(#wp)"></path>
+
+  <path d="M135 65 H165 Q184 65 195 86
+           L252 188 L308 86 Q320 65 340 65
+           H360 L283 214 Q270 238 247 238
+           Q223 238 210 214 Z" fill="url(#wp)"></path>
+
+  <path d="M55 155 C-10 235 25 275 135 248
+           C245 220 343 135 355 78" fill="none" stroke="url(#wp)" stroke-width="8" stroke-linecap="round"></path>
+
+  <rect x="348" y="12" width="20" height="20" rx="2" fill="#35D5F5"></rect>
+  <rect x="378" y="40" width="18" height="18" rx="2" fill="#8260F5"></rect>
+  <rect x="351" y="68" width="17" height="17" rx="2" fill="#547BFA"></rect>
+</svg>
