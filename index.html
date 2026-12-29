@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./asset/styles/normalize.css" />
     <link rel="stylesheet" href="./asset/styles/index.css" />
     <link rel="shortcut icon" href="./asset/image/favicon.svg" />
     <link
@@ -12,19 +13,27 @@
     <title>Web pedia</title>
   </head>
   <body>
-    <header>
-      <img src="./asset/image/logo.svg" alt="logo" />
+    <header class="header container">
+      <img class="header-logo" src="./asset/image/logo.svg" alt="logo" />
 
-      <ul>
-        <li><a href="#">خانه</a></li>
-        <li><a href="#">مقالات</a></li>
-        <li><a href="#">دسته بندی</a></li>
-        <li><a href="#">درباره ما</a></li>
+      <ul class="header-menu">
+        <li class="header-menu-item">
+          <a class="header-menu-link" href="#">خانه</a>
+        </li>
+        <li class="header-menu-item">
+          <a class="header-menu-link" href="#">مقالات</a>
+        </li>
+        <li class="header-menu-item">
+          <a class="header-menu-link" href="#">دسته بندی</a>
+        </li>
+        <li class="header-menu-item">
+          <a class="header-menu-link" href="#">درباره ما</a>
+        </li>
       </ul>
 
-      <div>
-        <span class="material-symbols-outlined"> search </span>
-        <input type="search" />
+      <div class="search">
+        <span class="material-symbols-outlined search-icon"> search </span>
+        <input class="search-input" type="search" placeholder="دنبال چی میگردی؟" />
       </div>
     </header>
   </body>
