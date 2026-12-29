@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap");
+
 :root {
   --text-xs: 12px;
   --text-sm: 14px;
@@ -38,6 +40,7 @@ html {
 
 body {
   background-color: var(--bg);
+  font-family: "Vazirmatn", sans-serif;
   color: var(--text);
 }
 
@@ -79,7 +82,7 @@ body {
 .search {
   position: relative;
   width: 250px;
-  height: 35px;
+  height: 45px;
 }
 
 .search-input {
@@ -95,6 +98,7 @@ body {
 
 .search-input::placeholder {
   color: var(--text-secondary);
+  font-size: var(--text-base);
 }
 
 .search-icon {
